@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="org.junit.jupiter.api.BeforeEach"/>
+    <fullyQualifiedTypeName name="main.java.com.miempresa.miapp.Calculadora"/>
+    <fullyQualifiedTypeName name="org.junit.jupiter.api.AfterEach"/>
+    <fullyQualifiedTypeName name="org.junit.jupiter.api.DisplayName"/>
+    <fullyQualifiedTypeName name="java.lang.IllegalArgumentException"/>
+    <fullyQualifiedTypeName name="main.java.com.miapp.miempresa.UsuarioService"/>
+    <fullyQualifiedTypeName name="main.java.com.miapp.miempresa.UsuarioDTO"/>
+    <fullyQualifiedTypeName name="main.test.com.miapp.miempresa.UsuarioControllerTest"/>
+    <fullyQualifiedTypeName name="main.java.com.miapp.miempresa.UsuarioController"/>
+    <fullyQualifiedTypeName name="org.mockito.Mockito"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="main.java.com.miempresa.miapp.ProductoDTO"/>
+    <fullyQualifiedTypeName name="eam.pw20251.basicweb.Product"/>
+    <fullyQualifiedTypeName name="eam.pw20251.basicweb.Empleado"/>
+    <fullyQualifiedTypeName name="eam.pw20251.basicweb.Venta"/>
+    <fullyQualifiedTypeName name="eam.pw20251.basicweb.Cliente"/>
+    <fullyQualifiedTypeName name="jakarta.servlet.http.HttpServletRequest"/>
+</qualifiedTypeNameHistroy>

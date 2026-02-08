@@ -1,0 +1,8 @@
+
+public class Saludos {
+
+	public static void saludarEstudiante( ) {
+	 System.out.println("Bienvenido estudiante");
+	}
+
+}

@@ -1,0 +1,13 @@
+INDEX VERSION 1.134
+C:\Users\sofia\eclipse-workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3186082557.index
+\HTTPWebProject001\src\main\java
+C:\Users\sofia\eclipse-workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\418553076.index
+\GestionVentas\src\main\java
+C:\Users\sofia\eclipse-workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4152276361.index
+\HTTPWebProject002\src\main\java
+C:\Users\sofia\eclipse-workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1053598898.index
+\HTTPWebProject002\src\main\java
+C:\Users\sofia\eclipse-workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1834417974.index
+\HTTPWebProject001\src\main\java
+C:\Users\sofia\eclipse-workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2133182242.index
+\HTTPWebProject002\src\main\java
